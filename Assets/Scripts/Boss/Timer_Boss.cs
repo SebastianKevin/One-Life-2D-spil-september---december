@@ -7,7 +7,7 @@ public class BossTimer : MonoBehaviour
     public float tidTilbage = 10.0f;
     public bool Boss_Dead;
 
-    void Update()
+    public void Update()
     {
         tidTilbage -= Time.deltaTime;
 

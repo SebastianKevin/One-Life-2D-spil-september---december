@@ -1346,13 +1346,16 @@ MonoBehaviour:
   m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 705374983}
-  m_Enabled: 1
+  m_Enabled: 0
   m_EditorHideFlags: 0
   m_Script: {fileID: 11500000, guid: fb51b387e56670346b56c385efbd6255, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::ObjectSpawner
-  SpearPrefab: {fileID: 6279701874620395035, guid: 6e6fe9fb6ba48c745b8354118fa7f99d, type: 3}
-  Wanted_Amount: 50
+  SpearPrefab: {fileID: 5131711806994664164, guid: abee878fc7d29664984988f6ec6a1a40, type: 3}
+  Wanted_Amount: 5
+  FallDelay: 2
+  MinDelay: 0.5
+  MaxDelay: 5
 --- !u!1 &802376678
 GameObject:
   m_ObjectHideFlags: 0
@@ -1369,6 +1372,8 @@ GameObject:
   - component: {fileID: 802376686}
   - component: {fileID: 802376685}
   - component: {fileID: 802376684}
+  - component: {fileID: 802376687}
+  - component: {fileID: 802376688}
   m_Layer: 0
   m_Name: Player
   m_TagString: Is_Player
@@ -1533,7 +1538,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: '::'
   Player_Dead: 0
   maxHealth: 1
-  damage: 1
+  damage: 0
 --- !u!68 &802376685
 EdgeCollider2D:
   m_ObjectHideFlags: 0
@@ -1635,6 +1640,36 @@ CustomCollider2D:
   m_CustomShapes:
     m_Shapes: []
     m_Vertices: []
+--- !u!114 &802376687
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 802376678}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 4ba4874bf359bc24aba5cdac4d7c3793, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::Spear_Delete
+  bottomScreenY: -130
+--- !u!114 &802376688
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 802376678}
+  m_Enabled: 0
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: fb51b387e56670346b56c385efbd6255, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::ObjectSpawner
+  SpearPrefab: {fileID: 5131711806994664164, guid: abee878fc7d29664984988f6ec6a1a40, type: 3}
+  Wanted_Amount: 5
+  FallDelay: 0
+  MinDelay: 0.5
+  MaxDelay: 2
 --- !u!1 &1118528577
 GameObject:
   m_ObjectHideFlags: 0
@@ -1843,7 +1878,6 @@ GameObject:
   m_Component:
   - component: {fileID: 1832546629}
   - component: {fileID: 1832546628}
-  - component: {fileID: 1832546627}
   - component: {fileID: 1832546626}
   m_Layer: 0
   m_Name: Spear Count (Delete)
@@ -1865,20 +1899,6 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Spear_Spawn
   spearCounterText: {fileID: 466435921}
---- !u!114 &1832546627
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 1832546625}
-  m_Enabled: 0
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 406d6168ee2b04042b46c38087866ea2, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: '::'
-  tidTilbage: 5
-  timerText: {fileID: 0}
 --- !u!212 &1832546628
 SpriteRenderer:
   serializedVersion: 2
