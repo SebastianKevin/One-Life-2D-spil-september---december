@@ -10,7 +10,7 @@ public class Spear_Counter : MonoBehaviour
     {
         GameObject[] foundSpears = GameObject.FindGameObjectsWithTag("Spear");
 
-        spearAmount = (foundSpears.Length - 1) / 2;
+        spearAmount = (foundSpears.Length) / 3;
 
         if (spearCounterText != null)
         {

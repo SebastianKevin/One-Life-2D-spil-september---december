@@ -21,7 +21,7 @@ public class Health_Boss : MonoBehaviour
         {
             TakeDamage(damage);
         }
-    }
+    }   
 
     public void TakeDamage(int damage)
     {

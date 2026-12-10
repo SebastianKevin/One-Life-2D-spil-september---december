@@ -1,23 +1,25 @@
 using UnityEngine;
-using UnityEngine.Rendering;
 
 public class Spear_Delete : MonoBehaviour
 {
+    public float bottomScreenY = -130f;
+    private BossTimer bossTimer;
+
     private void Start()
     {
-        GetComponent<BossTimer>();
+        // Find BossTimer script i scene
+        bossTimer = FindFirstObjectByType<BossTimer>();
     }
-    public float bottomScreenY = -130f;
 
     void Update()
     {
-        if(gameObject.transform.position.y < bottomScreenY)
+        if (transform.position.y < bottomScreenY)
         {
             Destroy(gameObject);
         }
-           
 
-        if (GetComponent<BossTimer>().Boss_Dead == true)
+        // Check bossTimer før den prøver at delete, yk.
+        if (bossTimer != null && bossTimer.Boss_Dead)
         {
             Destroy(gameObject);
         }

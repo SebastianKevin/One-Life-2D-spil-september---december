@@ -13,6 +13,8 @@ GameObject:
   - component: {fileID: 8474843479097420048}
   - component: {fileID: 3749682992212656639}
   - component: {fileID: 3202805996635561731}
+  - component: {fileID: 1839024262678689136}
+  - component: {fileID: 5864654315567145327}
   m_Layer: 0
   m_Name: Spear_Base
   m_TagString: Spear
@@ -162,12 +164,42 @@ MonoBehaviour:
   m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 250410360560155559}
-  m_Enabled: 0
+  m_Enabled: 1
   m_EditorHideFlags: 0
   m_Script: {fileID: 11500000, guid: 4ba4874bf359bc24aba5cdac4d7c3793, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Spear_Delete
   bottomScreenY: -130
+--- !u!114 &1839024262678689136
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 250410360560155559}
+  m_Enabled: 0
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 67202deb91944664c8efe92e3616a6a1, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::BossTimer
+  animator: {fileID: 0}
+  tidTilbage: 5
+  Boss_Dead: 0
+--- !u!114 &5864654315567145327
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 250410360560155559}
+  m_Enabled: 0
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 29ad7a6a15371e841bc3a40a0230b012, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::Health_Player
+  Player_Dead: 0
+  maxHealth: 3
+  damage: 1
 --- !u!1 &5131711806994664164
 GameObject:
   m_ObjectHideFlags: 0
@@ -180,6 +212,7 @@ GameObject:
   - component: {fileID: 6089684729494449747}
   - component: {fileID: -3732396040702039611}
   - component: {fileID: 3452546126733840520}
+  - component: {fileID: 5469477914941317513}
   m_Layer: 0
   m_Name: Spear
   m_TagString: Spear
@@ -224,7 +257,7 @@ MonoBehaviour:
   m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 5131711806994664164}
-  m_Enabled: 1
+  m_Enabled: 0
   m_EditorHideFlags: 0
   m_Script: {fileID: 11500000, guid: 47dd71958d76e984a9e899968c81ca85, type: 3}
   m_Name: 
@@ -271,16 +304,31 @@ EdgeCollider2D:
   m_Points:
   - {x: 0.27202, y: 2.3848302}
   - {x: -0.083486706, y: 2.375781}
-  - {x: -0.101370156, y: -1.2239208}
-  - {x: -0.3805679, y: -1.1788373}
-  - {x: 0.08200376, y: -2.429827}
-  - {x: 0.5257913, y: -1.2258451}
-  - {x: 0.24530017, y: -1.2369328}
+  - {x: -0.072915256, y: -1.2052633}
+  - {x: -0.43747705, y: -1.197495}
+  - {x: 0.08200376, y: -2.3738542}
+  - {x: 0.58270025, y: -1.1885298}
+  - {x: 0.2524138, y: -1.2089463}
   - {x: 0.20834681, y: 2.3173351}
   m_AdjacentStartPoint: {x: 0, y: 0}
   m_AdjacentEndPoint: {x: 0, y: 0}
   m_UseAdjacentStartPoint: 0
   m_UseAdjacentEndPoint: 0
+--- !u!114 &5469477914941317513
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 5131711806994664164}
+  m_Enabled: 0
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 67202deb91944664c8efe92e3616a6a1, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::BossTimer
+  animator: {fileID: 0}
+  tidTilbage: 5
+  Boss_Dead: 0
 --- !u!1 &8025444433357004057
 GameObject:
   m_ObjectHideFlags: 0
@@ -294,6 +342,8 @@ GameObject:
   - component: {fileID: 548427200914223497}
   - component: {fileID: 7357340907917174524}
   - component: {fileID: 3362098364003818708}
+  - component: {fileID: 4954632842054617875}
+  - component: {fileID: 4824983338202477409}
   m_Layer: 0
   m_Name: Spear_Head
   m_TagString: Spear
@@ -448,9 +498,39 @@ MonoBehaviour:
   m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 8025444433357004057}
-  m_Enabled: 0
+  m_Enabled: 1
   m_EditorHideFlags: 0
   m_Script: {fileID: 11500000, guid: 4ba4874bf359bc24aba5cdac4d7c3793, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Spear_Delete
   bottomScreenY: -130
+--- !u!114 &4954632842054617875
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 8025444433357004057}
+  m_Enabled: 0
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 67202deb91944664c8efe92e3616a6a1, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::BossTimer
+  animator: {fileID: 0}
+  tidTilbage: 5
+  Boss_Dead: 0
+--- !u!114 &4824983338202477409
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 8025444433357004057}
+  m_Enabled: 0
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 29ad7a6a15371e841bc3a40a0230b012, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::Health_Player
+  Player_Dead: 0
+  maxHealth: 3
+  damage: 1

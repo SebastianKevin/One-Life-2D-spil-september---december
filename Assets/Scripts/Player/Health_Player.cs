@@ -27,13 +27,14 @@ public class Health_Player : MonoBehaviour
     private void Die()
     {
         Player_Dead = true;
-        gameObject.SetActive(false);
+        Destroy(gameObject);
     }
- 
+
     private void OnTriggerEnter2D(Collider2D other)
     {
-        if(other == transform.root) return; // Ignore collisions med sig selv
-
-        other.GetComponent<Health_Player>()?.TakeDamage(damage);
+        if (other.CompareTag("Spear"))
+        {
+            TakeDamage(damage);
+        }
     }
 }

@@ -17,7 +17,7 @@ public class Timer : MonoBehaviour
         {
             tidTilbage = 0f;
             timerText.text = "00:00";
-            enabled = false; // Stops Update() from running until re-enabled
+            enabled = false; // Stopper upd fra at køre, imens tiden er 0
             return;
         }
 
