@@ -22,11 +22,11 @@ AnimationClip:
     curve:
     - time: 0
       value: {fileID: 7225262925886453796, guid: f60de05dceb41fe4da77c8832227def7, type: 3}
-    - time: 0.083333336
+    - time: 0.1
       value: {fileID: -4336423689032408115, guid: f60de05dceb41fe4da77c8832227def7, type: 3}
-    - time: 0.25
+    - time: 0.3
       value: {fileID: -2057867481231840196, guid: f60de05dceb41fe4da77c8832227def7, type: 3}
-    - time: 0.41666666
+    - time: 0.51666665
       value: {fileID: -3457405124020262762, guid: f60de05dceb41fe4da77c8832227def7, type: 3}
     - time: 10
       value: {fileID: -3457405124020262762, guid: f60de05dceb41fe4da77c8832227def7, type: 3}
